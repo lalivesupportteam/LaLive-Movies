@@ -22,7 +22,5 @@ https://streamvin.com/cdn/hls/1b5670daa297cbdeafccd5efa93008b4/master.txt
 https://streamvin.com/cdn/hls/e2c2e2c3e1e472d5eba7b2af5d170b04/master.txt
 #EXTINF:-1 tvg-name="Unmadham " tvg-logo="https://www.5movierulz.mortgage/uploads/Unmadham-Malayalam.jpg" group-title="Movies / Malayalam / 2026",Unmadham [Malayalam]
 https://streamvin.com/cdn/hls/b90d88a12c68621183d4e5b209c519ad/master.txt
-#EXTINF:-1 tvg-name="Secret of Kalinga HD" tvg-logo="https://www.5movierulz.training/uploads/Aasha-Malayalam.jpg" group-title="Movies / Malayalam / 2026"",Secret of Kalinga HD
-#EXTVLCOPT:http-referrer=https://hicine.help/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="Secret of Kalinga HD" tvg-logo="https://www.5movierulz.training/uploads/Secret of Kalinga.jpg" group-title="Movies / Malayalam / 2026" type="mkv" referer="https://hicine.help/" userAgent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/158.0.0.0 Safari/537.36",Secret of Kalinga HD
 https://pub-649fcc2c96984f898e5691d52e57ee23.r2.dev/beaf20b58d6bec41e3c57e6d494f097d?token=1797257671
